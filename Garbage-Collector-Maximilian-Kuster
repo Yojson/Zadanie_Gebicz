@@ -1,0 +1,7 @@
+Garbage Collector w środowisku maszyny wirtualenej Javy 
+jest odpowiedzialny za wykrywanie i zwalnianie pamięci zajmowanej 
+przez obiekty które nie sa juz potrzebne. Mechanizm ten jest
+niezbedny w aby zapobiegac wyciekom pamięci i utrzymywać 
+płynne działanie aplikacji. 
+Dzieki autmatycznemu zarzadzaniu pamiecia programista moze skoncentrować się 
+na implementacji logiki aplikaci.
